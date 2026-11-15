@@ -11,6 +11,7 @@ const IMAGES = [
   { src: "/project6.jpg", alt: "Forme Living — luxury furniture e-commerce" },
   { src: "/project1.jpg", alt: "Artsy — art e-commerce platform" },
   { src: "/project2.jpg", alt: "Artlabs — creative studio landing page" },
+  { src: "/project7.jpg", alt: "fiscaly — enterprise-grade fintech SaaS platform" },
 ];
 
 export function MovingPictures() {
@@ -27,9 +28,8 @@ export function MovingPictures() {
        * - Clone set is aria-hidden to avoid screen reader duplication
        */}
       <div
-        className={`flex w-max gap-4 px-4 ${
-          prefersReducedMotion ? "" : "animate-marquee"
-        }`}
+        className={`flex w-max gap-4 px-4 ${prefersReducedMotion ? "" : "animate-marquee"
+          }`}
       >
         {/* Real set — read by screen readers */}
         {IMAGES.map(({ src, alt }) => (
