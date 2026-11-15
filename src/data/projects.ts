@@ -157,7 +157,7 @@ export const PROJECTS: Project[] = [
 
   {
     id: "campusconnect",
-    title: "CampusConnect – Student Community Platform",
+    title: "CampusConnect - Student Community Platform",
     tagline: "One platform for student life: marketplace, housing, and services.",
     summary:
       "CampusConnect is a full-stack student community platform that brings campus marketplaces, accommodation listings, local services, and study groups together. It provides students with a centralized space to discover opportunities, connect with others, and make transactions.",
